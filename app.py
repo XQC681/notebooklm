@@ -32,7 +32,7 @@ from pypdf import PdfReader
 
 # If Google retires this model name, change it in the sidebar (or set
 # GEMINI_MODEL in Streamlit secrets) - no code change needed.
-DEFAULT_MODEL = "gemini-2.5-flash"
+DEFAULT_MODEL = "gemini-3.5-flash"
 
 MAX_SOURCE_CHARS = 300_000  # ~75k tokens - plenty for Flash, keeps things fast
 MAX_BULLETS = 6
